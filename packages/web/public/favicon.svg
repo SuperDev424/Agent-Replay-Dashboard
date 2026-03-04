@@ -1,14 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Base -->
-  <line x1="9" y1="28" x2="23" y2="28" />
-  <!-- Tower -->
-  <path d="M13 28 L14.5 12 H17.5 L19 28" />
-  <!-- Lamp -->
-  <rect x="14" y="8" width="4" height="4" rx="1" fill="currentColor" opacity="0.15" />
-  <path d="M14 8 Q16 5 18 8" />
-  <!-- Beams -->
-  <line x1="10" y1="7" x2="6" y2="5" opacity="0.4" />
-  <line x1="22" y1="7" x2="26" y2="5" opacity="0.4" />
-  <line x1="10" y1="10" x2="5" y2="10" opacity="0.4" />
-  <line x1="22" y1="10" x2="27" y2="10" opacity="0.4" />
+<svg width="32" height="32" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M70 122 L20 98 L70 74 L120 98 Z" stroke="#7c3aed" stroke-width="2.5" fill="#7c3aed" fill-opacity="0.06" stroke-opacity="0.3"/>
+  <path d="M70 99 L20 75 L70 51 L120 75 Z" stroke="#8b5cf6" stroke-width="3" fill="#8b5cf6" fill-opacity="0.06" stroke-opacity="0.38"/>
+  <path d="M70 68 L20 44 L70 20 L120 44 Z" stroke="#f97316" stroke-width="3.5" fill="#f97316" fill-opacity="0.2" stroke-opacity="0.8"/>
+  <circle cx="88" cy="32" r="5" fill="#f97316" opacity="0.9"/>
 </svg>
